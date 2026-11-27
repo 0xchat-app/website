@@ -54,8 +54,9 @@
         <h3>Local Encrypted Storage</h3>
         <p>In XChat, your private key is encrypted and stored in a local database, with the encryption database key stored in iOS Keychain for iOS devices and Android Keystore for Android devices.</p>
         
-        <h3>No Data Collection</h3>
-        <p><span class="highlight">XChat</span> does not collect, store, or transmit any personal data, technical data, or usage information. We operate on a zero-data collection principle, ensuring complete privacy for our users.</p>
+        <h3>Anonymous Usage Statistics</h3>
+        <p><span class="highlight">XChat</span> does not collect your messages, contacts, name, keys or other personal data. To see where people get stuck, the Android app sends anonymous usage statistics to our analytics provider, PostHog: which steps of the app were reached (for example the sign-up steps, the subscription page and whether a purchase went through or was canceled, invite links opened, copied or shared, and that a first message or call was made), device and app details (app version, device model, operating system, language, time zone, screen size, and network type and carrier name), the approximate location (country and city) that PostHog derives from the connection's IP address, and the Google Play link the app was installed from.</p>
+        <p>These statistics carry a random identifier created on your device. They are not linked to your XChat account or public key, and they never include message content, names, contacts, keys, circle or relay addresses, or invite links. You can turn them off at any time in Settings &rarr; Advanced &rarr; Share anonymous usage data. Nothing is sent while Tor is enabled.</p>
         
         <h3>Messages &amp; Contacts</h3>
         <p><span class="highlight">XChat</span> uses Nostr MLS technology for encryption, ensuring that no third party can decrypt or access the content of your private messages and contacts. XChat only stores end-to-end encrypted messages on Nostr relays to deliver them to your device.</p>

@@ -1,0 +1,5 @@
+# The XChat app links to these addresses (login, paywall and About pages).
+# They lived under /protocols/ before the site moved to Workers; without
+# these lines they fall through to the SPA and show the 0xchat home page.
+/protocols/xchat-privacy-policy.html /xchat-privacy-policy.html 301
+/protocols/xchat-terms-of-use.html /xchat-terms-of-use.html 301
