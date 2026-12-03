@@ -129,6 +129,23 @@
         </a>
       </div>
 
+      <!-- The team's other app -->
+      <a
+        href="https://xchat.chat"
+        target="_blank"
+        rel="noopener"
+        class="group mt-6 block max-w-3xl ml-auto border border-gradient-contact-card rounded-2xl px-6 py-5 bg-black transition-all duration-300 hover:border-gradient-contact-card-hover hover:shadow-lg hover:shadow-gradient-contact-card"
+        aria-label="XChat, private chat and calls for family and close friends, from the 0xchat team"
+      >
+        <div class="flex items-center justify-end gap-3">
+          <font-awesome-icon icon="fa-solid fa-users" class="w-5 h-5 gradient-icon" />
+          <p class="font-[var(--font-orbitron)] text-lg text-white">Also from us: XChat</p>
+        </div>
+        <p class="mt-3 font-mono text-xs text-gray-400 text-right">
+          // Private chat &amp; calls for your family and closest friends, no phone number — xchat.chat
+        </p>
+      </a>
+
       <!-- Stats or trust indicators -->
       <div class="mt-24 grid grid-cols-2 md:grid-cols-3 gap-8 md:gap-12 max-w-3xl ml-auto">
         <div class="group text-right">
