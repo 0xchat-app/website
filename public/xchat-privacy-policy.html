@@ -56,7 +56,8 @@
         
         <h3>Anonymous Usage Statistics</h3>
         <p><span class="highlight">XChat</span> does not collect your messages, contacts, name, keys or other personal data. To see where people get stuck, the Android app sends anonymous usage statistics to our analytics provider, PostHog: which steps of the app were reached (for example the sign-up steps, the subscription page and whether a purchase went through or was canceled, invite links opened, copied or shared, and that a first message or call was made), device and app details (app version, device model, operating system, language, time zone, screen size, and network type and carrier name), the approximate location (country and city) that PostHog derives from the connection's IP address, and the Google Play link the app was installed from.</p>
-        <p>These statistics carry a random identifier created on your device. They are not linked to your XChat account or public key, and they never include message content, names, contacts, keys, circle or relay addresses, or invite links. You can turn them off at any time in Settings &rarr; Advanced &rarr; Share anonymous usage data. Nothing is sent while Tor is enabled.</p>
+        <p>The Android app also records sessions of how the app is used, to see where people get stuck: a series of screenshots of XChat's own screens and where you tapped, sent to PostHog. On the welcome, plan-size and subscription pages they show the page as you see it (apart from your circle's name). Everywhere else &mdash; your chats, contacts, profile and circle names, settings &mdash; all text and images are blacked out on your phone before anything is sent, so only the layout and your taps are recorded. Password and private-key fields are always blacked out, recording pauses during calls, and Google Play's payment screen is never recorded.</p>
+        <p>These statistics and recordings carry a random identifier created on your device. They are not linked to your XChat account or public key, and they never include message content, names, contacts, keys, circle or relay addresses, or invite links. You can turn these statistics and recordings off at any time in Settings &rarr; Advanced &rarr; Share anonymous usage data. Nothing is sent while Tor is enabled.</p>
         
         <h3>Messages &amp; Contacts</h3>
         <p><span class="highlight">XChat</span> uses Nostr MLS technology for encryption, ensuring that no third party can decrypt or access the content of your private messages and contacts. XChat only stores end-to-end encrypted messages on Nostr relays to deliver them to your device.</p>
@@ -79,7 +80,7 @@
         <h2>Contact Us</h2>
         <p>If you have any questions about this Privacy Policy, please contact us at <a href="mailto:support@0xchat.com" style="color: #a67efe; text-decoration: none;">support@0xchat.com</a></p>
         
-        <p><em>Last Modified: August 2025</em></p>
+        <p><em>Last Modified: December 2026</em></p>
     </div>
 </body>
 </html>
